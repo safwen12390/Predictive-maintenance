@@ -1,0 +1,14 @@
+# Datasets and processed files
+data/
+*.csv
+*.pkl
+
+# Models
+models/
+*.h5
+*.keras
+*.pb
+
+# Python cache and Jupyter checkpoints
+__pycache__/
+.ipynb_checkpoints/
